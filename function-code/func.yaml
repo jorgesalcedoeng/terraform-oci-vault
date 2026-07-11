@@ -1,0 +1,8 @@
+schema_version: 20180708
+name: secret-rotator
+version: 1.0.0
+runtime: python
+build_image: fnproject/python:3.11-dev
+run_image: fnproject/python:3.11
+memory: 256
+timeout: 120
